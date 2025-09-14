@@ -1,0 +1,30 @@
+                      .appointment-table th, .appointment-table td {
+                              border: 1px solid #dee2e6;
+                              padding: 12px 15px;
+                              text-align: center;
+							  vertical-align:middle;
+                              font-size: medium; /* Slightly enlarge font size for table content */
+            }
+
+                  .action-btn {
+                          background-color: #198754; /* Dark green for all buttons */
+                          color: white;
+                          padding: 8px 16px;
+                          border: none;
+                          border-radius: 4px;
+                          cursor: pointer;
+                          transition: background 0.3s ease;
+                margin: 2px; /* Add some margin between buttons */
+
+            }
+
+                      .action-btn:hover {
+                              background-color: #157347; /* Slightly darker green on hover */
+			}
+			
+					input::placeholder {
+    font-size: 15px; /* Change this to your desired size */
+  }
+					#contact-form input{background:none;height:60px;width:100%;padding:10px 25px;padding-right:30px;border:0;color:#112957;font-weight:500;text-transform:capitalize;border-radius:0px;border-bottom:2px solid #e9f0f4;font-size:15px; margin:0p}
+					
+					.end-btn{border:none;padding:18px 58px 18px 19px;text-transform:capitalize;border-radius:6px;cursor:pointer;color:#fff;display:inline-block;font-size:16px;background-size:200%;transition:0.6s;box-shadow:0px 7px 21px 0px rgba(0,0,0,0.12);background-image:linear-gradient(to left, #e92f2f, #bd0e0e, #e92f2f)}.end-btn i{color:#ffffff;font-size:13px;font-weight:500;position:relative;left:26px;-webkit-transition:.4s;-moz-transition:.4s;-o-transition:.4s;transition:.4s}.end-btn:hover i{left:30px}.end-btn:hover{background-position:right}.end-btn.focus,.end-btn:focus{outline:0;box-shadow:none}

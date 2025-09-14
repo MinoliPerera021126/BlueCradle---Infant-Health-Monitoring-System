@@ -1,0 +1,14 @@
+# Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# EF Core / Database
+*.mdf
+*.ldf
+
+# Node/Frontend (if any npm packages)
+node_modules/
+dist/

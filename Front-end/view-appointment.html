@@ -1,0 +1,507 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title> View Appointments </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/gijgo.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/animated-headline.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+	<link rel="stylesheet" href="assets/css/appointment-table.css">
+	<link rel="stylesheet" href="assets/css/registration-form.css">
+</head>
+<body>
+    <!-- ? Preloader Start -->
+    <div id="preloader-active">
+        <div class="preloader d-flex align-items-center justify-content-center">
+            <div class="preloader-inner position-relative">
+                <div class="preloader-circle"></div>
+                <div class="preloader-img pere-text">
+                    <img src="assets/img/logo/preloader.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Preloader Start -->
+    <header>
+        <!--? Header Start -->
+        <div class="header-area">
+            <div class="main-header header-sticky px-0">
+                <div class="container-fluid">
+                    <div class="row align-items-center">
+                        <!-- Logo -->
+                        <div class="col-xl-2 col-lg-2 col-md-1">
+                            <div class="logo">
+                                <a href="index.html"><img src="assets/img/logo/logo_header.png" alt="" style="width: auto; height: 65px;"></a>
+                            </div>
+                        </div>
+                        <div class="col-xl-10 col-lg-10 col-md-10">
+                            <div class="menu-main d-flex align-items-center justify-content-end">
+                                <!-- Main-menu -->
+                                <div class="main-menu f-right d-none d-lg-block">
+                                    <nav>
+                                        <ul id="navigation">
+                                            <li><a href="index-after-login-midwife.html">Home</a></li>
+											<li><a href="dashboard-midwife.html">Dashboard</a></li>
+                                            <li><a href="create-clinic-session.html">Create Clinic Session</a></li>
+                                            <li><a href="view-appointment.html">View Appoiments</a></li>
+                                            <li><a href="medical-history midwife.html">Medical History</a></li>
+                                            <li><a href="vaccine-schedule mid wife.html">Vaccine Schedule</a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                                <div class="header-right-btn f-right d-none d-lg-block ml-30">
+                                    <a href="#" class="btn header-btn" onclick="confirmLogout(event)">Logout</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Mobile Menu -->
+                        <div class="col-12">
+                            <div class="mobile_menu d-block d-lg-none"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Header End -->
+    </header>
+    <main>
+        <!--? Hero Start -->
+        <div class="slider-area2">
+            <div class="slider-height2 d-flex align-items-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-12">
+                            <div class="hero-cap hero-cap2 text-center">
+                                <h2>View Appoiments</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Hero End -->
+		<div class="row">
+			<!-- Form -->
+			<form id="contact-form" action="#" method="POST" class="flex-grow-1 py-2 px-5" style="font-size: 15px;">
+				<div class="row">
+					<div class="col-lg-1 mb-3 d-flex align-items-center">
+						<label for="dateField">Clinic Date: </label>
+					</div>
+					<div class="col-lg-3 mb-3">
+						<input type="text" id="dateField" name="clinicdate" placeholder="Clinic Date" class="form-control" readonly>
+					</div>
+
+					<div class="col-lg-1 mb-3 d-flex align-items-center">
+						<label for="dateField">Start Time: </label>
+					</div>
+					<div class="col-lg-3 mb-3">
+						<input type="text" id="dateField" name="starttime" placeholder="Start Time" class="form-control" readonly>
+					</div>
+
+					<div class="col-lg-1 mb-3 d-flex align-items-center">
+						<label for="dateField">End Time: </label>
+					</div>
+					<div class="col-lg-3 mb-3">
+						<input type="text" id="dateField" name="endtime" placeholder="End Time" class="form-control" readonly>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-lg-2 mb-3">
+						<a href="#" class="end-btn end-btn end-btn-primary" style="padding: 10px;" onclick="confirmEndSession(event)">End Session</a>
+					</div>
+				</div>
+				<div class="row">
+					<div class="table-responsive">
+						<table class="table table-striped table-bordered appointment-table" style="font-size: medium;">
+							<thead class="thead-dark">
+								<tr>
+									<th>Session ID</th>
+									<th>Appointment No.</th>
+									<th>Child ID</th>
+									<th>Child Name</th>
+									<th>Purpose</th>
+								</tr>
+							</thead>
+							<tbody id="appointments-tbody">
+								<!-- Sample Data Rows (Replace with dynamic PHP content) -->
+								
+								<!-- More rows -->
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</form>
+		</div>
+        <!--? View Appoiment  Start-->
+    </main>
+    <footer>
+        <!--? Footer Start-->
+        <div class="footer-area section-bg" data-background="assets/img/gallery/footer_bg.jpg">
+            <div class="container">
+                <div class="footer-top footer-padding">
+                    <div class="row d-flex justify-content-between">
+                        <div class="col-xl-3 col-lg-3 col-md-4 col-sm-8">
+                            <div class="single-footer-caption mb-50">
+                                <!-- logo -->
+                                <div class="footer-logo">
+                                    <a href="index.html"><img src="assets/img/logo/logo_footer.png" alt="" style="width: auto; height: 65px;"></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-5">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>About Us</h4>
+                                    <div class="footer-pera">
+                                        <p class="info1">
+                                            The Infant Health Management System is a unified digital
+                                            platform developed to support the early healthcare of infants.
+                                        </p>
+                                        <p class="info1">
+                                            We help parents register children, track vaccinations and
+                                            medical history, and assist midwives in managing clinical sessions, updating
+                                            health data, and guiding parents — all in a secure and accessible
+                                            environment.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-6 col-sm-8">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-number mb-50">
+                                    <h4><span>+94 </span>77 777 7777</h4>
+                                    <p>IHMS@gmail.com</p>
+                                </div>
+                                <!-- Form -->
+                                <div class="footer-form">
+                                    <div id="mc_embed_signup">
+                                        <form target="_blank"
+                                              action="https://spondonit.us12.list-manage.com/subscribe/post?u=1462626880ade1ac87bd9c93a&amp;id=92a4423d01"
+                                              method="get" class="subscribe_form relative mail_part" novalidate="true">
+                                            <input type="email" name="EMAIL" id="newsletter-form-email"
+                                                   placeholder=" Email Address " class="placeholder hide-on-focus"
+                                                   onfocus="this.placeholder = ''"
+                                                   onblur="this.placeholder = 'Your email address'">
+                                            <div class="form-icon">
+                                                <button type="submit" name="submit" id="newsletter-submit"
+                                                        class="email_icon newsletter-submit button-contactForm">
+                                                    Send
+                                                </button>
+                                            </div>
+                                            <div class="mt-10 info"></div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="row d-flex justify-content-between align-items-center">
+                        <div class="col-xl-9 col-lg-8">
+                            <div class="footer-copy-right">
+                                <p>
+                                    <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                                    Copyright &copy;
+                                    <script>document.write(new Date().getFullYear());</script> All rights reserved!
+                                    <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End-->
+    </footer>
+    <!-- Scroll Up -->
+    <div id="back-top">
+        <a title="Go to Top" href="#"> <i class="fas fa-level-up-alt"></i></a>
+    </div>
+
+    <!-- JS here -->
+
+    <script src="./assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <!-- Jquery, Popper, Bootstrap -->
+    <script src="./assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="./assets/js/popper.min.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+    <!-- Jquery Mobile Menu -->
+    <script src="./assets/js/jquery.slicknav.min.js"></script>
+
+    <!-- Jquery Slick , Owl-Carousel Plugins -->
+    <script src="./assets/js/owl.carousel.min.js"></script>
+    <script src="./assets/js/slick.min.js"></script>
+    <!-- One Page, Animated-HeadLin -->
+    <script src="./assets/js/wow.min.js"></script>
+    <script src="./assets/js/animated.headline.js"></script>
+    <script src="./assets/js/jquery.magnific-popup.js"></script>
+
+    <!-- Date Picker -->
+    <script src="./assets/js/gijgo.min.js"></script>
+    <!-- Nice-select, sticky -->
+    <script src="./assets/js/jquery.nice-select.min.js"></script>
+    <script src="./assets/js/jquery.sticky.js"></script>
+
+    <!-- counter , waypoint -->
+    <script src="./assets/js/jquery.counterup.min.js"></script>
+    <script src="./assets/js/waypoints.min.js"></script>
+    <script src="./assets/js/jquery.countdown.min.js"></script>
+    <!-- contact js -->
+    <script src="./assets/js/contact.js"></script>
+    <script src="./assets/js/jquery.form.js"></script>
+    <script src="./assets/js/jquery.validate.min.js"></script>
+    <script src="./assets/js/mail-script.js"></script>
+    <script src="./assets/js/jquery.ajaxchimp.min.js"></script>
+
+    <!-- Jquery Plugins, main Jquery -->
+    <script src="./assets/js/plugins.js"></script>
+    <script src="./assets/js/main.js"></script>
+	
+	<!-- Sweetalert2 -->
+	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+	
+	<script>
+		function confirmLogout(event) {
+			event.preventDefault(); // Prevent default link behavior
+			Swal.fire({
+				title: 'Are you sure?',
+				text: "You will be logged out!",
+				icon: 'warning',
+				showCancelButton: true,
+				confirmButtonColor: '#3085d6',
+				cancelButtonColor: '#d33',
+				confirmButtonText: 'Yes, log out',
+				cancelButtonText: 'Cancel'
+			}).then((result) => {
+				if (result.isConfirmed) {
+					window.location.href = 'index.html'; // Redirect to logout page
+				}
+			});
+		}
+		
+		function confirmEndSession(event) {
+			event.preventDefault(); // Prevent default link behavior
+			Swal.fire({
+				title: 'Are you sure?',
+				text: "This can't be undone.",
+				icon: 'warning',
+				showCancelButton: true,
+				confirmButtonColor: '#3085d6',
+				cancelButtonColor: '#d33',
+				confirmButtonText: 'Yes, End Session',
+				cancelButtonText: 'Cancel'
+			}).then((result) => {
+				if (result.isConfirmed) {
+					window.location.href = 'dashboard-midwife.html'; // Redirect to logout page
+				}
+			});
+		}
+	</script>
+
+    <script>
+        const API_BASE = "http://localhost:5161/api";
+
+        // Utility: Add Authorization header (always get fresh token)
+        function authHeaders() {
+            const token = localStorage.getItem('token');
+            return {
+                'Content-Type': 'application/json',
+                'Authorization': 'Bearer ' + token
+            };
+        }
+
+        // Fetch active session and display clinic info + appointments
+        async function loadActiveSessionAndAppointments() {
+            const token = localStorage.getItem('token');
+            if (!token) {
+                Swal.fire('Unauthorized', 'Please log in again.', 'error');
+                return;
+            }
+            try {
+                // Find active session
+                const sessionRes = await fetch(`${API_BASE}/session/all`, { headers: authHeaders() });
+                if (sessionRes.status === 401 || sessionRes.status === 403) {
+                    Swal.fire('Forbidden', 'You are not authorized to view this page.', 'error');
+                    return;
+                }
+                if (!sessionRes.ok) throw new Error('Failed to fetch sessions');
+                const sessions = await sessionRes.json();
+                const activeSession = sessions.find(s => s.isActive);
+                if (!activeSession) {
+                    document.getElementById('appointments-tbody').innerHTML = '';
+                    setSessionFields('', '', '');
+                    Swal.fire('No Active Session', 'No active clinic session found.', 'info');
+                    return;
+                }
+                // Set session fields (readonly)
+                setSessionFields(
+                    formatDate(activeSession.clinicDate),
+                    formatTime(activeSession.startTime),
+                    formatTime(activeSession.endTime)
+                );
+                // Fetch appointments for this session
+                const appointRes = await fetch(`${API_BASE}/appointment/by-session/${activeSession.sessionId}`, { headers: authHeaders() });
+                if (appointRes.status === 401 || appointRes.status === 403) {
+                    Swal.fire('Forbidden', 'You are not authorized to view appointments.', 'error');
+                    return;
+                }
+                if (!appointRes.ok) throw new Error('Failed to fetch appointments');
+                const appointments = await appointRes.json();
+                renderAppointmentsTable(appointments);
+                // Store sessionId for end session
+                window.currentSessionId = activeSession.sessionId;
+            } catch (err) {
+                Swal.fire('Error', err.message, 'error');
+            }
+        }
+
+        // Render appointments table
+        function renderAppointmentsTable(appointments) {
+            const tbody = document.getElementById('appointments-tbody');
+            tbody.innerHTML = '';
+            if (!appointments || appointments.length === 0) {
+                tbody.innerHTML = '<tr><td colspan="5" class="text-center">No appointments for this session.</td></tr>';
+                return;
+            }
+            appointments.forEach((a, idx) => {
+                let purposeBtn = '';
+                const safeName = (a.child && a.child.fullName) ? a.child.fullName.replace(/'/g, "\\'") : '';
+                // Get the clinic date from the session property (adjust property name if needed)
+                const clinicDate = (a.session && a.session.clinicDate) ? a.session.clinicDate : '';
+                if (a.purpose === "Vaccination") {
+                    purposeBtn = `<button type="button" class="action-btn" onclick="goToPurpose('vaccination', ${a.childId}, '${safeName}', '${clinicDate}')">Vaccination</button>`;
+                } else if (a.purpose === "Medical Check-Ups") {
+                    purposeBtn = `<button type="button" class="action-btn" onclick="goToPurpose('medical', ${a.childId}, '${safeName}', '${clinicDate}')">Medical Check-Ups</button>`;
+                } else if (a.purpose === "All") {
+                   purposeBtn = `<button type="button" class="action-btn" onclick="goToPurpose('all', ${a.childId}, '${safeName}', '${clinicDate}')">All</button>`;
+                }
+                tbody.innerHTML += `
+                    <tr>
+                        <td>${a.sessionId}</td>
+                        <td>${idx + 1}</td>
+                        <td>${a.childId}</td>
+                        <td>${a.child && a.child.fullName ? a.child.fullName : ''}</td>
+                        <td>${purposeBtn}</td>
+                    </tr>
+                `;
+            });
+
+
+        }
+
+        // Purpose button navigation
+        function goToPurpose(type, childId, childName, date) {
+            if (type === 'vaccination') {
+                // Pass childId and childName via query string
+                window.location.href = `vaccination-update-form.html?childId=${encodeURIComponent(childId)}&childName=${encodeURIComponent(childName)}&date=${encodeURIComponent(date)}`;
+            } else if (type === 'medical') {
+                let url = `medical-data-update-form.html?childId=${encodeURIComponent(childId)}&childName=${encodeURIComponent(childName)}&date=${encodeURIComponent(date)}`;
+                window.location.href = url;
+            } else if (type === 'all') {
+                let url = `both-forms.html?childId=${encodeURIComponent(childId)}&childName=${encodeURIComponent(childName)}&date=${encodeURIComponent(date)}`;
+                window.location.href = url;
+            }
+        }
+
+
+        // Set session fields (readonly)
+        function setSessionFields(date, start, end) {
+            document.querySelector('input[name="clinicdate"]').value = date;
+            document.querySelector('input[name="starttime"]').value = start;
+            document.querySelector('input[name="endtime"]').value = end;
+            document.querySelector('input[name="clinicdate"]').readOnly = true;
+            document.querySelector('input[name="starttime"]').readOnly = true;
+            document.querySelector('input[name="endtime"]').readOnly = true;
+        }
+
+        // Date & time formatting helpers
+        function formatDate(d) {
+            // If backend returns "2025-07-08"
+            if (!d) return '';
+            const [y, m, day] = d.split('-');
+            return `${day}/${m}/${y}`;
+        }
+        function formatTime(t) {
+            // If backend returns "14:30:00"
+            if (!t) return '';
+            let [h, m] = t.split(':');
+            h = parseInt(h);
+            const ampm = h >= 12 ? 'PM' : 'AM';
+            h = h % 12 || 12;
+            return `${h}:${m} ${ampm}`;
+        }
+
+        // End Session logic
+        async function confirmEndSession(event) {
+            event.preventDefault();
+            if (!window.currentSessionId) {
+                Swal.fire('No Active Session', 'No active session to end.', 'info');
+                return;
+            }
+            Swal.fire({
+                title: 'Are you sure?',
+                text: "This will end the current session and clear all appointments from this view.",
+                icon: 'warning',
+                showCancelButton: true,
+                confirmButtonColor: '#3085d6',
+                cancelButtonColor: '#d33',
+                confirmButtonText: 'Yes, End Session',
+                cancelButtonText: 'Cancel'
+            }).then(async (result) => {
+                if (result.isConfirmed) {
+                    try {
+                        const res = await fetch(`${API_BASE}/appointment/end-session/${window.currentSessionId}`, {
+                            method: 'POST',
+                            headers: authHeaders()
+                        });
+                        if (res.status === 401 || res.status === 403) {
+                            Swal.fire('Forbidden', 'You are not authorized to end the session.', 'error');
+                            return;
+                        }
+                        if (res.ok) {
+                            Swal.fire('Session Ended', 'The session has been ended.', 'success');
+                            document.getElementById('appointments-tbody').innerHTML = '';
+                            setSessionFields('', '', '');
+                            window.currentSessionId = null;
+                        } else {
+                            const errText = await res.text();
+                            Swal.fire('Error', errText || 'Failed to end session.', 'error');
+                        }
+                    } catch (err) {
+                        Swal.fire('Error', err.message, 'error');
+                    }
+                }
+            });
+        }
+
+        // On page load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadActiveSessionAndAppointments();
+        });
+    </script>
+
+
+
+
+
+</body>
+</html>

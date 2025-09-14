@@ -1,0 +1,162 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title> Select Role </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/gijgo.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/animated-headline.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+
+</head>
+
+<body>
+    <!-- ? Preloader Start -->
+		<div id="preloader-active">
+			<div class="preloader d-flex align-items-center justify-content-center">
+				<div class="preloader-inner position-relative">
+					<div class="preloader-circle" style="transform: scale(18);"></div>
+					<div class="preloader-img pere-text">
+						<img src="assets/img/logo/preloader.png" alt="" style="transform: scale(1.5);">
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- Preloader End -->
+    
+    <main>
+        <div class="d-flex justify-content-center align-items-center" style="min-height: 100vh; background: linear-gradient(to right, #4c89f3, #0b2a60); width:100%;">
+			<!--? Contact form Start -->
+			<div class="contact-form-main">
+				<div class="container-fluid px-0">
+					<div class="row">
+						<div class="col-md-12 col-lg-12 mx-0 px-0">
+							<div class="form-wrapper card p-4 mx-5 shadow" style="width:600px; border-radius:15px;">
+								<!--Section Tittle  -->
+								<div class="form-tittle">
+									<div class="row ">
+										<div class="col-xl-12">
+											<div class="section-tittle section-tittle2">
+												<span>Select Role</span>
+											</div>
+										</div>
+									</div>
+								</div>
+								<!--End Section Tittle  -->
+								<form id="contact-form" method="GET">
+									<div class="row">
+										<div class="col-lg-12 col-md-12 mb-30">
+											<div class="select-itms f-center">
+												<select name="userrole" id="userrole" style="font-weight: bold;">
+													<!--color changing part-->
+													<option value="" disabled selected hidden>Select Role</option>
+													<option value="parent">Parent</option>
+													<option value="midwife">Midwife</option>
+												</select>
+											</div>
+										</div>
+										<div class="col-lg-12 col-md-12 mb-0 px-0">
+											<div class="header-right-btn d-flex justify-content-center">
+												<button type="button" onclick="handleRoleSelection()" class="btn header-btn mt-5">Proceed</button>
+											</div>
+											<div> 
+												<h5 id="error-message" style="color: red; text-align: center; margin-top: 10px;"></h5>
+											</div>
+										</div>
+									</div>
+								</form>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- contact left Img-->
+			</div>
+		</div>
+        <!-- Contact form End -->
+
+    </main>
+
+    <!-- JS here -->
+
+    <script src="./assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <!-- Jquery, Popper, Bootstrap -->
+    <script src="./assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="./assets/js/popper.min.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+    <!-- Jquery Mobile Menu -->
+    <script src="./assets/js/jquery.slicknav.min.js"></script>
+
+    <!-- Jquery Slick , Owl-Carousel Plugins -->
+    <script src="./assets/js/owl.carousel.min.js"></script>
+    <script src="./assets/js/slick.min.js"></script>
+    <!-- One Page, Animated-HeadLin -->
+    <script src="./assets/js/wow.min.js"></script>
+    <script src="./assets/js/animated.headline.js"></script>
+    <script src="./assets/js/jquery.magnific-popup.js"></script>
+
+    <!-- Date Picker -->
+    <script src="./assets/js/gijgo.min.js"></script>
+    <!-- Nice-select, sticky -->
+    <script src="./assets/js/jquery.nice-select.min.js"></script>
+    <script src="./assets/js/jquery.sticky.js"></script>
+
+    <!-- counter , waypoint -->
+    <script src="./assets/js/jquery.counterup.min.js"></script>
+    <script src="./assets/js/waypoints.min.js"></script>
+    <script src="./assets/js/jquery.countdown.min.js"></script>
+    <!-- contact js -->
+    <script src="./assets/js/contact.js"></script>
+    <script src="./assets/js/jquery.form.js"></script>
+    <script src="./assets/js/jquery.validate.min.js"></script>
+    <script src="./assets/js/mail-script.js"></script>
+    <script src="./assets/js/jquery.ajaxchimp.min.js"></script>
+
+    <!-- Jquery Plugins, main Jquery -->
+    <script src="./assets/js/plugins.js"></script>
+    <script src="./assets/js/main.js"></script>
+	
+	<script>
+		function handleRoleSelection() {
+			var role = document.getElementById("userrole").value;
+			var errorDiv = document.getElementById("error-message");
+
+			if (role === "parent") {
+				window.location.href = "registration-form-parent.html";
+			} else if (role === "midwife") {
+				window.location.href = "registration-form-midwife.html";
+			} else {
+				errorDiv.textContent = "Please select a role before proceeding.";
+			}
+		}
+		
+		window.addEventListener('pageshow', function(event) {
+		if (event.persisted || window.performance && window.performance.getEntriesByType('navigation')[0].type === 'back_forward') {
+		  // Reset form fields
+		  document.getElementById("contact-form").reset();
+		  // Clear error message
+		  document.getElementById("error-message").textContent = "";
+		}
+	  });
+	</script>
+
+</body>
+
+</html>

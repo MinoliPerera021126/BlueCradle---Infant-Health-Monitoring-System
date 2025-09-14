@@ -1,0 +1,317 @@
+﻿<!doctype html>
+<html class="no-js" lang="zxx">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title> Medical Data Updates & Vaccinations </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/gijgo.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/animated-headline.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        .slider-area2 {
+            background: linear-gradient(135deg, #84fab0, #8fd3f4), url('nursing dashboard background photos/GettyImages-1169499435-1.jpg') center center/cover no-repeat;
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .slider-height2 {
+            height: auto;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-cap2 h2 {
+            font-size: 36px;
+            color: #ffffff;
+            font-weight: 600;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        form input, form textarea, form select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 15px; /* Adjusted to be consistent */
+        }
+
+        label{
+            font-size: 12px;
+        }
+
+        form button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px; /* Adjusted for better visibility */
+            font-weight: bold;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="preloader-active">
+        <div class="preloader d-flex align-items-center justify-content-center">
+            <div class="preloader-inner position-relative">
+                <div class="preloader-circle"></div>
+                <div class="preloader-img pere-text">
+                    <img src="assets/img/logo/preloaderloder.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <main>
+        <div class="slider-area2" id="medicalUpdateSection">
+            <div class="slider-height2 d-flex align-items-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-12">
+                            <div class="hero-cap hero-cap2 text-center">
+                                <h2>Medical Update</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+           <div class="container mt-5 mb-5">
+            <h2>Medical Update Form</h2>
+            <form id="medicalForm" autocomplete="off">
+                <label for="medicalDate">Date:</label>
+                <input type="date" id="medicalDate" name="medicalDate" required readonly>
+
+                <label for="childId">Child ID:</label>
+                <input type="text" id="childId" name="childId" required readonly>
+
+                <label for="childName">Child Name:</label>
+                <input type="text" id="childName" name="childName" readonly>
+
+                <label for="weight">Weight (kg):</label>
+                <input type="number" step="0.01" id="weight" name="weight" required min="0">
+
+                <label for="height">Height (cm):</label>
+                <input type="number" step="0.01" id="height" name="height" required min="0">
+
+                <label for="headCircumference">Head Circumference (cm):</label>
+                <input type="number" step="0.01" id="headCircumference" name="headCircumference" required min="0">
+
+                <label for="notes">Other Medical Notes:</label>
+                <textarea id="notes" name="notes" rows="3" placeholder="Enter any additional notes..."></textarea>
+
+                <div style="text-align: center; margin-top: 20px;">
+                    <button type="submit">Save Record</button>
+                </div>
+            </form>
+        </div>
+
+<!--<script>
+    function fetchChildName() {
+        const childId = document.getElementById('childId').value;
+        const childNameField = document.getElementById('childName');
+        
+        // Clear the name field if ID is empty
+        if(!childId) {
+            childNameField.value = '';
+            return;
+        }
+        
+        // In a real implementation, this would make an AJAX call to your backend
+        // For demonstration, we'll simulate a database lookup
+        const sampleNames = {
+            'CH001': 'John Doe',
+            'CH002': 'Jane Smith',
+            'CH003': 'Michael Johnson',
+            'CH004': 'Emily Williams'
+        };
+        
+        // Simulate a delay for database lookup
+        setTimeout(() => {
+            if(sampleNames[childId]) {
+                childNameField.value = sampleNames[childId];
+            } else {
+                childNameField.value = "Child not found (will show real name when connected to database)";
+            }
+        }, 300);
+    }
+</script> -->
+            <!--------------table start-->
+            
+    </main>
+  
+    <div id="back-top">
+        <a title="Go to Top" href="#"> <i class="fas fa-level-up-alt"></i></a>
+    </div>
+
+    <script src="./assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <script src="./assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="./assets/js/popper.min.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+    <script src="./assets/js/jquery.slicknav.min.js"></script>
+
+    <script src="./assets/js/owl.carousel.min.js"></script>
+    <script src="./assets/js/slick.min.js"></script>
+    <script src="./assets/js/wow.min.js"></script>
+    <script src="./assets/js/animated.headline.js"></script>
+    <script src="./assets/js/jquery.magnific-popup.js"></script>
+
+    <script src="./assets/js/gijgo.min.js"></script>
+    <script src="./assets/js/jquery.nice-select.min.js"></script>
+    <script src="./assets/js/jquery.sticky.js"></script>
+
+    <script src="./assets/js/jquery.counterup.min.js"></script>
+    <script src="./assets/js/waypoints.min.js"></script>
+    <script src="./assets/js/jquery.countdown.min.js"></script>
+    <script src="./assets/js/contact.js"></script>
+    <script src="./assets/js/jquery.form.js"></script>
+    <script src="./assets/js/jquery.validate.min.js"></script>
+    <script src="./assets/js/mail-script.js"></script>
+    <script src="./assets/js/jquery.ajaxchimp.min.js"></script>
+
+    <script src="./assets/js/plugins.js"></script>
+    <script src="./assets/js/main.js"></script>
+
+    <script>
+        document.getElementById('vaccinationForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent default form submission
+
+            const childId = document.getElementById('childId').value;
+            const vaccineName = document.getElementById('vaccineName').value;
+            const givenDate = document.getElementById('givenDate').value;
+            const status = document.getElementById('status').value;
+
+            document.getElementById('resChildId').textContent = childId;
+            document.getElementById('resVaccineName').textContent = vaccineName;
+            document.getElementById('resDate').textContent = givenDate;
+            document.getElementById('resStatus').textContent = status;
+
+            document.getElementById('result').style.display = 'block';
+
+            // You would typically send this data to a server using fetch() or XMLHttpRequest
+            console.log('Vaccination Data Submitted:', { childId, vaccineName, givenDate, status });
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+    const API_BASE = "http://localhost:5161/api";
+
+    function authHeaders() {
+        const token = localStorage.getItem('token');
+        return {
+            'Content-Type': 'application/json',
+            'Authorization': 'Bearer ' + token
+        };
+    }
+
+    // On page load: pre-fill child info from query params
+    document.addEventListener('DOMContentLoaded', async function() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const childId = urlParams.get('childId');
+        const childName = urlParams.get('childName');
+        const medicalDate = urlParams.get('date');
+
+        document.getElementById('childId').value = childId || '';
+        document.getElementById('childName').value = childName || '';
+        if (medicalDate) document.getElementById('medicalDate').value = medicalDate;
+
+        // Fetch child name if not passed
+        if (childId && !childName) {
+            try {
+                const res = await fetch(`${API_BASE}/child/${childId}`, { headers: authHeaders() });
+                if (res.ok) {
+                    const child = await res.json();
+                    document.getElementById('childName').value = child.fullName || '';
+                }
+            } catch {}
+        }
+    });
+
+    document.getElementById('medicalForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+
+        // Gather values
+        const childId = document.getElementById('childId').value.trim();
+        const medicalDate = document.getElementById('medicalDate').value;
+        const weight = document.getElementById('weight').value.trim();
+        const height = document.getElementById('height').value.trim();
+        const headCircumference = document.getElementById('headCircumference').value.trim();
+        const notes = document.getElementById('notes').value.trim();
+
+        // Validation
+        let errors = [];
+        if (!childId) errors.push("Child ID is required.");
+        if (!medicalDate) errors.push("Date is required.");
+        if (!weight || isNaN(weight) || Number(weight) <= 0) errors.push("Valid weight is required.");
+        if (!height || isNaN(height) || Number(height) <= 0) errors.push("Valid height is required.");
+        if (!headCircumference || isNaN(headCircumference) || Number(headCircumference) <= 0) errors.push("Valid head circumference is required.");
+
+        if (errors.length > 0) {
+            Swal.fire('Validation Error', errors.join('<br>'), 'error');
+            return;
+        }
+
+        // Prepare DTO for AppointmentController/complete-checkup endpoint
+        const dto = {
+            childId: parseInt(childId),
+            vaccineId: 0, // Not used for medical-only update
+            dueDate: medicalDate,
+            givenDate: null,
+            vaccineStatus: "",
+            vaccineNotes: "",
+            medicalDate: medicalDate,
+            weight: parseFloat(weight),
+            height: parseFloat(height),
+            headCircumference: parseFloat(headCircumference),
+            medicalNotes: notes,
+            updatedBy: localStorage.getItem('midwifeName') || 'Midwife'
+        };
+
+        const submitBtn = document.querySelector('#medicalForm button[type="submit"]');
+        submitBtn.disabled = true;
+
+        try {
+            const res = await fetch(`${API_BASE}/appointment/complete-checkup`, {
+                method: 'POST',
+                headers: authHeaders(),
+                body: JSON.stringify(dto)
+            });
+            submitBtn.disabled = false;
+            if (!res.ok) {
+                const errText = await res.text();
+                Swal.fire('Error', errText || 'Failed to update medical record.', 'error');
+                return;
+            }
+            Swal.fire('Success', 'Medical record updated successfully!', 'success').then(() => {
+                window.location.href = 'view-appointment.html';
+            });
+        } catch (err) {
+            submitBtn.disabled = false;
+            Swal.fire('Error', err.message, 'error');
+        }
+    });
+    </script>
+
+</body>
+</html>

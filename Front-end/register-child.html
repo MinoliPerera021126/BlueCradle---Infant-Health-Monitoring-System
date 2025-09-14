@@ -1,0 +1,518 @@
+<!doctype html>
+<html class="no-js" lang="zxx">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title> Child Registration </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+
+    <!-- CSS here -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/slicknav.css">
+    <link rel="stylesheet" href="assets/css/flaticon.css">
+    <link rel="stylesheet" href="assets/css/gijgo.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/animated-headline.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/fontawesome-all.min.css">
+    <link rel="stylesheet" href="assets/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/nice-select.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Flatpickr CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+
+    <style>
+        .field-error {
+            color: red;
+            margin-top: 10px;
+            font-size: 14px;
+            min-height: 20px;
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <!-- ? Preloader Start -->
+    <div id="preloader-active">
+        <div class="preloader d-flex align-items-center justify-content-center">
+            <div class="preloader-inner position-relative">
+                <div class="preloader-circle"></div>
+                <div class="preloader-img pere-text">
+                    <img src="assets/img/logo/loder.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Preloader Start -->
+    <header>
+        <!--? Header Start -->
+        <div class="header-area">
+            <div class="main-header header-sticky">
+                <div class="container-fluid">
+                    <div class="row align-items-center">
+                        <!-- Logo -->
+                        <div class="col-xl-2 col-lg-2 col-md-1">
+                            <div class="logo">
+                                <a href="index-after-login-parent.html"><img src="assets/img/logo/logo_header.png" alt="" style="width: auto; height: 65px;"></a>
+                            </div>
+                        </div>
+                        <div class="col-xl-10 col-lg-10 col-md-10">
+                            <div class="menu-main d-flex align-items-center justify-content-end">
+                                <!-- Main-menu -->
+                                <div class="main-menu f-right d-none d-lg-block">
+                                    <nav>
+                                        <ul id="navigation">
+                                            <li><a href="index-after-login-parent.html">Home</a></li>
+											<li><a href="parent-dashboard.html">Dashboard</a></li>
+                                            <li><a href="register-child.html">Register Child</a></li>
+                                            <li><a href="make-appointment.html">Appointment</a></li>
+                                            <li><a href="vaccine-schedule.html">Vaccine Schedule</a></li>
+                                            <li><a href="medical-history.html">Medical History</a></li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                                <div class="header-right-btn f-right d-none d-lg-block ml-30">
+                                    <a href="#" class="btn header-btn" onclick="confirmLogout(event)">Log Out</a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Mobile Menu -->
+                        <div class="col-12">
+                            <div class="mobile_menu d-block d-lg-none"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Header End -->
+    </header>
+    <main>
+        <!--? Hero Start -->
+        <div class="slider-area2">
+            <div class="slider-height2 d-flex align-items-center">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-12">
+                            <div class="hero-cap hero-cap2 text-center">
+                                <h2>Child Registration</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Hero End -->
+
+        <!--? Contact form Start -->
+        <div class="contact-form-main">
+            <div class="container-fluid">
+                <div class="row justify-content-end">
+                    <div class="col-md-12 col-lg-6">
+                        <div class="form-wrapper">
+                            <!-- Section Title -->
+										<div class="form-tittle pl-5 pb-5">
+											<div class="section-tittle section-tittle2">
+												<span style="font-size: 24px; font-weight: bold;">Child Registration</span>
+											</div>
+										</div>
+
+										<!-- Form -->
+										<form id="contact-form" action="#" method="POST" class="flex-grow-1 py-2 px-5">
+											<div class="row">
+												<div class="col-lg-6 mb-5">
+													<h3>Basic Information</h3>
+												</div>
+											</div>
+											<div class="row">
+												<div class="col-lg-12 mb-3">
+													<input type="text" id="fullname" name="fullname" placeholder="Child's Full Name" class="form-control">
+                                                    <div class="field-error" id="error-fullname"></div>
+												</div>
+												
+												<div class="col-lg-6 col-md-6">
+													<div class="form-box calendar-icon">
+														<input type="text" id="datepicker" name="dob" placeholder="Date of Birth">
+                                                        <div class="field-error" id="error-datepicker"></div>
+													</div>
+												</div>
+												
+												<div class="col-lg-6 col-md-6 mb-3">
+													<div class="select-itms">
+														<select name="gender" id="gender">
+														  <option value="" disabled selected hidden>Gender</option>
+														  <option value="Male">Male</option>
+														  <option value="Female">Female</option>
+														</select>
+                                                        <div class="field-error" id="error-gender"></div>
+													</div>
+												</div>
+												
+												<div class="col-lg-6 mb-3">
+													<input type="text" id="bcno" name="bcno" placeholder="Birth Certificate Number" class="form-control">
+                                                    <div class="field-error" id="error-bcno"></div>
+												</div>
+												
+												<div class="col-lg-6 col-md-6 mb-3">
+													<div class="select-itms">
+														<select name="phmarea" id="phmarea">
+														  <option value="" disabled selected hidden>Public Health Midwife Area</option>
+														  <option value="Area 01">Area 01</option>
+														  <option value="Area 02">Area 02</option>
+														  <option value="Area 03">Area 03</option>
+														</select>
+                                                        <div class="field-error" id="error-phmarea"></div>
+													</div>
+												</div>
+											</div>
+											
+											<div class="row">
+												<div class="col-lg-6 my-5 pt-3">
+													<h3>Medical Information</h3>
+												</div>
+											</div>
+											
+											<div class="row">
+												<div class="col-lg-6 mb-3">
+													<input type="text" id="birthheight" name="birthheight" placeholder="Birth Height" class="form-control">
+                                                    <div class="field-error" id="error-birthheight"></div>
+												</div>
+												
+												<div class="col-lg-6 mb-3">
+													<input type="text" id="birthweight" name="birthweight" placeholder="Birth Weight" class="form-control">
+                                                    <div class="field-error" id="error-birthweight"></div>
+												</div>
+
+                                                <div class="col-lg-6 mb-3">
+													<input type="text" id="headCircumference" name="headCircumference" placeholder="Head Circumference" class="form-control">
+                                                    <div class="field-error" id="error-headCircumference"></div>
+												</div>
+																						
+												<div class="col-lg-12 col-md-12">
+													<div class="form-box user-icon mb-3">
+														<textarea class="form-control" rows="5" id="medicalNotes" name="medicalNotes" placeholder="Other Medical Notes" style="font-size: 15px; border-color: #e9f0f4;"></textarea>
+													</div>
+												</div>
+											</div>
+											
+											<div class="row">
+												<div class="col-lg-12 my-5 pt-3">
+													<button type="submit" class="btn header-btn btn-primary" style="padding: 10px 20px;">Register</button>
+												</div>
+											</div>
+										</form>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-12 p-0">
+                        <img src="assets/img/gallery/childregister.avif" alt="Child"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+            <!-- contact left Img-->
+
+        </div>
+        <!-- Contact form End -->
+
+    </main>
+    <footer>
+        <!--? Footer Start-->
+        <div class="footer-area section-bg" data-background="assets/img/gallery/footer_bg.jpg">
+            <div class="container">
+                <div class="footer-top footer-padding">
+                    <div class="row d-flex justify-content-between">
+                        <div class="col-xl-3 col-lg-3 col-md-4 col-sm-8">
+                            <div class="single-footer-caption mb-50">
+                                <!-- logo -->
+                                <div class="footer-logo">
+                                    <a href="index.html"><img src="assets/img/logo/logo_footer.png" alt="" style="width: auto; height: 65px;"></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-4 col-md-6 col-sm-5">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-tittle">
+                                    <h4>About Us</h4>
+                                    <div class="footer-pera">
+                                        <p class="info1">The Infant Health Management System is a unified digital
+                                            platform developed to support the early healthcare of infants.</p>
+                                        <p class="info1">We help parents register children, track vaccinations and
+                                            medical history, and assist midwives in managing clinical sessions, updating
+                                            health data, and guiding parents — all in a secure and accessible
+                                            environment.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-6 col-sm-8">
+                            <div class="single-footer-caption mb-50">
+                                <div class="footer-number mb-50">
+                                    <h4><span>+94 </span>77 777 7777</h4>
+                                    <p>IHMS@gmail.com</p>
+                                </div>
+                                <!-- Form -->
+                                <div class="footer-form">
+                                    <div id="mc_embed_signup">
+                                        <form target="_blank"
+                                            action="https://spondonit.us12.list-manage.com/subscribe/post?u=1462626880ade1ac87bd9c93a&amp;id=92a4423d01"
+                                            method="get" class="subscribe_form relative mail_part" novalidate="true">
+                                            <input type="email" name="EMAIL" id="newsletter-form-email"
+                                                placeholder=" Email Address " class="placeholder hide-on-focus"
+                                                onfocus="this.placeholder = ''"
+                                                onblur="this.placeholder = 'Your email address'">
+                                            <div class="form-icon">
+                                                <button type="submit" name="submit" id="newsletter-submit"
+                                                    class="email_icon newsletter-submit button-contactForm">
+                                                    Send
+                                                </button>
+                                            </div>
+                                            <div class="mt-10 info"></div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="row d-flex justify-content-between align-items-center">
+                        <div class="col-xl-9 col-lg-8">
+                            <div class="footer-copy-right">
+                                <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                                    Copyright &copy;
+                                    <script>document.write(new Date().getFullYear());</script> All rights reserved!
+                                    <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer End-->
+    </footer>
+    <!-- Scroll Up -->
+    <div id="back-top">
+        <a title="Go to Top" href="#"> <i class="fas fa-level-up-alt"></i></a>
+    </div>
+
+    <!-- JS here -->
+
+    <script src="./assets/js/vendor/modernizr-3.5.0.min.js"></script>
+    <!-- Jquery, Popper, Bootstrap -->
+    <script src="./assets/js/vendor/jquery-1.12.4.min.js"></script>
+    <script src="./assets/js/popper.min.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+    <!-- Jquery Mobile Menu -->
+    <script src="./assets/js/jquery.slicknav.min.js"></script>
+
+    <!-- Jquery Slick , Owl-Carousel Plugins -->
+    <script src="./assets/js/owl.carousel.min.js"></script>
+    <script src="./assets/js/slick.min.js"></script>
+    <!-- One Page, Animated-HeadLin -->
+    <script src="./assets/js/wow.min.js"></script>
+    <script src="./assets/js/animated.headline.js"></script>
+    <script src="./assets/js/jquery.magnific-popup.js"></script>
+
+    <!-- Date Picker -->
+    <script src="./assets/js/gijgo.min.js"></script>
+    <!-- Nice-select, sticky -->
+    <script src="./assets/js/jquery.nice-select.min.js"></script>
+    <script src="./assets/js/jquery.sticky.js"></script>
+
+    <!-- counter , waypoint -->
+    <script src="./assets/js/jquery.counterup.min.js"></script>
+    <script src="./assets/js/waypoints.min.js"></script>
+    <script src="./assets/js/jquery.countdown.min.js"></script>
+    <!-- contact js -->
+    <script src="./assets/js/contact.js"></script>
+    <script src="./assets/js/jquery.form.js"></script>
+    <script src="./assets/js/jquery.validate.min.js"></script>
+    <script src="./assets/js/mail-script.js"></script>
+    <script src="./assets/js/jquery.ajaxchimp.min.js"></script>
+
+    <!-- Jquery Plugins, main Jquery -->
+    <script src="./assets/js/plugins.js"></script>
+    <script src="./assets/js/main.js"></script>
+	
+	<!-- Include Flatpickr -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+	<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+	
+	<!-- Sweetalert2 -->
+	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+	
+	<script>
+	  flatpickr("#datepicker", {
+		dateFormat: "d/m/Y",
+	  });
+	</script>
+	
+	<script>
+		function confirmLogout(event) {
+			event.preventDefault(); // Prevent default link behavior
+			Swal.fire({
+				title: 'Are you sure?',
+				text: "You will be logged out!",
+				icon: 'warning',
+				showCancelButton: true,
+				confirmButtonColor: '#3085d6',
+				cancelButtonColor: '#d33',
+				confirmButtonText: 'Yes, log out',
+				cancelButtonText: 'Cancel'
+			}).then((result) => {
+				if (result.isConfirmed) {
+					window.location.href = 'index.html'; // Redirect to logout page
+				}
+			});
+		}
+	</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        const API_BASE = "http://localhost:5161/api";
+
+        // Utility: Add Authorization header
+        function authHeaders() {
+            const token = localStorage.getItem('token');
+            return {
+                'Content-Type': 'application/json',
+                'Authorization': 'Bearer ' + token
+            };
+        }
+
+        // Get parentId from localStorage (should be set after login)
+        function getParentId() {
+            return localStorage.getItem('parentId');
+        }
+
+        // Convert date from d/m/Y to YYYY-MM-DD
+        function parseDate(dateStr) {
+            if (!dateStr) return null;
+            const parts = dateStr.split('/');
+            if (parts.length !== 3) return null;
+            const [day, month, year] = parts;
+            return `${year}-${month.padStart(2, '0')}-${day.padStart(2, '0')}`;
+        }
+
+        // Clear all errors
+        function clearFieldErrors() {
+            document.querySelectorAll('.field-error').forEach(div => div.textContent = '');
+        }
+
+        function setFieldError(field, message) {
+            document.getElementById('error-' + field).textContent = message;
+        }
+
+        document.getElementById('contact-form').addEventListener('submit', async function (e) {
+            e.preventDefault();
+            clearFieldErrors();
+
+            // Gather values
+            const fullname = document.getElementById('fullname').value.trim();
+            const dobRaw = document.getElementById('datepicker').value.trim();
+            const dob = parseDate(dobRaw);
+            const gender = document.getElementById('gender').value;
+            const bcno = document.getElementById('bcno').value.trim();
+            const phmarea = document.getElementById('phmarea').value;
+            const birthheight = document.getElementById('birthheight').value.trim();
+            const birthweight = document.getElementById('birthweight').value.trim();
+            const headCircumference = document.getElementById('headCircumference').value.trim();
+            const medicalNotes = document.getElementById('medicalNotes').value.trim();
+
+            let hasError = false;
+            if (!fullname) { setFieldError('fullname', "Full Name is required."); hasError = true; }
+            if (!dob) { setFieldError('datepicker', "Valid Date of Birth is required."); hasError = true; }
+            if (!gender) { setFieldError('gender', "Gender is required."); hasError = true; }
+            if (!bcno) { setFieldError('bcno', "Birth Certificate Number is required."); hasError = true; }
+            if (!phmarea) { setFieldError('phmarea', "PHM Area is required."); hasError = true; }
+            if (!birthheight || isNaN(birthheight) || Number(birthheight) <= 0) { setFieldError('birthheight', "Valid Birth Height is required."); hasError = true; }
+            if (!birthweight || isNaN(birthweight) || Number(birthweight) <= 0) { setFieldError('birthweight', "Valid Birth Weight is required."); hasError = true; }
+            if (!headCircumference || isNaN(headCircumference) || Number(headCircumference) <= 0) { setFieldError('headCircumference', "Valid Head Circumference is required."); hasError = true; }
+
+            const parentId = getParentId();
+            if (!parentId) {
+                Swal.fire('Error', 'Parent ID missing. Please log in again.', 'error');
+                return;
+            }
+            if (hasError) return;
+
+            // Prepare child object (note: property names must match C# model)
+            const child = {
+                fullName: fullname,
+                dob: dob, // "YYYY-MM-DD"
+                gender: gender,
+                birthCertNo: bcno,
+                phmArea: phmarea,
+                parentId: parseInt(parentId)
+            };
+
+            // Register child
+            let childId;
+            try {
+                const res = await fetch(`${API_BASE}/child/register`, {
+                    method: 'POST',
+                    headers: authHeaders(),
+                    body: JSON.stringify(child)
+                });
+                if (!res.ok) {
+                    const errText = await res.text();
+                    Swal.fire('Error', errText || 'Failed to register child.', 'error');
+                    return;
+                }
+                const data = await res.json();
+                childId = data.childId;
+            } catch (err) {
+                Swal.fire('Error', err.message, 'error');
+                return;
+            }
+
+            // Prepare medical health record DTO
+            const medicalDto = {
+                childId: parseInt(childId),
+                date: dob, // "YYYY-MM-DD"
+                weight: parseFloat(birthweight),
+                height: parseFloat(birthheight),
+                headCircumference: parseFloat(headCircumference),
+                notes: medicalNotes,
+                updatedBy: parentId
+            };
+
+            // Save medical record (POST /api/childmedicalhealth or similar)
+            try {
+                const res = await fetch(`${API_BASE}/childmedicalhealth/add`, {
+                    method: 'POST',
+                    headers: authHeaders(),
+                    body: JSON.stringify(medicalDto)
+                });
+                if (!res.ok) {
+                    const errText = await res.text();
+                    Swal.fire('Error', errText || 'Failed to save medical record.', 'error');
+                    return;
+                }
+                Swal.fire({
+                    icon: 'success',
+                    title: 'Registration Successful!',
+                    text: 'Child registered and medical record saved.',
+                    confirmButtonColor: '#28a745'
+                }).then(() => {
+                    window.location.href = 'parent-dashboard.html';
+                });
+            } catch (err) {
+                Swal.fire('Error', err.message, 'error');
+            }
+        });
+    </script>
+
+
+</body>
+
+</html>
